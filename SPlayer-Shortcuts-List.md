@@ -1,5 +1,3 @@
-
-
 # Shortcuts 
 > A list of Keyboard Shortcuts for SPlayer.
 
@@ -50,6 +48,11 @@
 |----------------|---------------|---------------|
 | Preferences... | ⌘ + ,         | ,             |
 | Boss Key       | ⌘ + \`        | Ctrl + \`     |
+
+
+<br />
+<hr />
+<br />
 
 
 ## 中文（简体）
